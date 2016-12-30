@@ -17,3 +17,5 @@ This project is being create by lyz studios and partners. This is a survival gam
 * Shelter Building
 * Temperature
 * Limited Storage capabilities 
+
+## Current Items:
