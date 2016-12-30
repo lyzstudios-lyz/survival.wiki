@@ -1,3 +1,5 @@
+[home](https://github.com/lyzstudios-lyz/survival/wiki)
+
 # Rock
 
 ## Description
